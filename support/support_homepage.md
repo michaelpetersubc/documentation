@@ -2,7 +2,7 @@
 
 This site is the home of the mapinator project. For the last 5 years undergraduate students at the Vancouver School of Economics have been collecting placement information for economics phd students. 
 
-[Read more about the mapinator including associated research projects.](https://support.econjobmarket.org/page/support/support_homepage.md)
+[Read more about the mapinator including associated research projects.](https://support.econjobmarket.org/page/support/mapinator.md)
 
 [The mapinator.](https://sage.microeconomics.ca)  Written originally by Amedeus D'Souza (Ph'd Chicago) and speed optimized by Alex Dong (Ph'd Yale)
 
