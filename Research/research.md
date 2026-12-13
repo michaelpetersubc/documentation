@@ -11,7 +11,7 @@ linked below.  You can read a
 * [The Mapinator Classification: Tier Estimation](https://montoya.econ.ubc.ca/papers/markets/markets_estimation.pdf) with James Yu
 * [The Mapinator Classification: Theory](https://montoya.econ.ubc.ca/papers/markets/markets.pdf)
 * [Rational Ignorance in Mechanism Design: Equal Priority Auctions](/wp/unobserved_mechanisms/equal_priority_auctions.pdf) with Li Hao
-* <a href="https://montoya.econ.ubc.ca/papers/can_ejm_help/can_ejm_help.pdf">Can Econjobmarket help Canadian Departments</a> with Michel Poitevin and Kim Nguyen
+* [Can Econjobmarket help Canadian Departments](https://montoya.econ.ubc.ca/papers/can_ejm_help/can_ejm_help.pdf)  with Michel Poitevin and Kim Nguyen
 * <a href="https://montoya.econ.ubc.ca/papers/unobserved_mechanisms/unobserved_mechanisms.pdf">Unobserved Mechanisms(Revised Aug/23)</a> with Li Hao.
 * <a href="https://montoya.econ.ubc.ca/papers/matching_by_luck/transitions.pdf">Understanding Transitions Using DIrected Search</a> with Kun Li and Pai Xu
 * <a href="/papers/digital_markets/digital_markets.pdf"> Can Mechanism Designers Exploit Buyers Market Information</a> May 2015
