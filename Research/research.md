@@ -13,20 +13,18 @@ linked below.  You can read a
 * [Rational Ignorance in Mechanism Design: Equal Priority Auctions](/wp/unobserved_mechanisms/equal_priority_auctions.pdf) with Li Hao
 * [Can Econjobmarket help Canadian Departments](https://montoya.econ.ubc.ca/papers/can_ejm_help/can_ejm_help.pdf)  with Michel Poitevin and Kim Nguyen
 * [Unobserved Mechanisms(Revised Aug/23)](https://montoya.econ.ubc.ca/papers/unobserved_mechanisms/unobserved_mechanisms.pdf) with Li Hao.
-* [Understanding Transitions Using DIrected Search](https://montoya.econ.ubc.ca/papers/matching_by_luck/transitions.pdf) with Kun Li and Pai Xu
+* [Understanding Transitions Using DIrected Search](https://montoya.econ.ubc.ca/papers/matching_by_luck/mike/transitions.pdf) with Kun Li and Pai Xu
 * [Can Mechanism Designers Exploit Buyers Market Information](/papers/digital_markets/digital_markets.pdf) May 2015
 * [Survey on Competing Mechnisms 2 - The revelation principle](/papers/ca_survey/ca_survey.pdf) Canadian Journal of Economics 47(2), May 2014, pages 373-397.
-* [Matching by Luck or Search: Evidence from the Executive Labor Market](/papers/matching_by_luck.pdf) with Pai Xu  and Kun Li Jan 2014)
-* [Reciprocal Relationships and Mechanism Design](https://montoya.econ.ubc.ca/papers/reciprocal_mechanisms/reciprocal_mechanisms.pdf) with Gorkem Celik  to appear in the Canadian Journal of Economics, 2015
-* [A Brief Survey of ideas in the Competing Mechanisms literature](/papers/competing.pdf) written for the Handbook of Market Design. Last Revised: 2010-08-24 14:18:45 -0700 (Tue, 24 Aug 2010)(Revision: 2)
-* [Reciprocal Contracting](/papers/dual_mechanisms.pdf) Last Revised: 2015-03-09 15:20:07 -0700 (Mon, 09 Mar 2015)(Revision: 201) to appear in the Journal of Economic Theory 
+* [Matching by Luck or Search: Evidence from the Executive Labor Market](/papers/matching_by_luck/working_paper/matching_by_luck.pdf) with Pai Xu  and Kun Li Jan 2014)
+* [Reciprocal Relationships and Mechanism Design](https://montoya.econ.ubc.ca/papers/equilibrium_rejection/equilibrium_rejection.pdf) with Gorkem Celik  to appear in the Canadian Journal of Economics, 2015
+* [A Brief Survey of ideas in the Competing Mechanisms literature](/papers/competing_survey/competing.pdf) written for the Handbook of Market Design. Last Revised: 2010-08-24 14:18:45 -0700 (Tue, 24 Aug 2010)(Revision: 2)
+* [Reciprocal Contracting](/papers/dual_mechanisms/dual_mechanisms.pdf) Last Revised: 2015-03-09 15:20:07 -0700 (Mon, 09 Mar 2015)(Revision: 201) to appear in the Journal of Economic Theory 
 * [A Folk Theorem for Competing Mechanisms](/papers/multiple_agency/multiple_agency.pdf) - with Christian Troncoso Valverde, Journal of Economic Theory  148(3) pp 953-973, 2013
 * [Definable and Contractible Contracts](/papers/folk_theorems/folk_theorem.pdf) - with Balazs Szentes, Econometrica 80(1) pp 363--411, 2012
-* [Equilibrium Rejection of a Mechanism](/papers/equilibrium_rejection/equilibrium_rejection.pdf) - with Gorkem Celik, Last Revised /web/htdocs/mike/equilibrium_rejection/equilibrium_rejection.pdf apparently not under version control(Revision /web/htdocs/mike/equilibrium_rejection/equilibrium_rejection.pdf)
 * [Foundations of Hedonic Equilibrium :A Bayesian Approach](/papers/foundations_hedonic_2/foundations_hedonic_2.pdf) 
 * [Other Regarding Preference: Outcomes, Intentions or Interdependence](/papers/ultimatum_game/ultimatum-game.pdf), with Yoram Halevy<br> , previously titled The Ultimatum Game; Interdependent Preferences in an Experimental Setting
-
-* [Truncated Hedonic Equilibrium](/papers/truncated_hedonic.pdf) 
+* [Truncated Hedonic Equilibrium](/papers/truncated_heconic/truncated_hedonic.pdf) 
 * [Unobservable Heterogeneity in Directed Search](https://montoya.econ.ubc.ca/papers/mixed_equilibrium/mixed_equilibrium.pdf) 
 * [Non-Cooperative Foundations of Hedonic Equilibrium](http://microeconomics.ca/michael_peters/dup_matching_limit_sequential.pdf) July 2004
 * [The Pre-Marital Investment Game](http://microeconomics.ca/michael_peters/matching_limit_sim.pdf) February 2004, Revised December 2005
