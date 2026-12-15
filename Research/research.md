@@ -37,7 +37,7 @@ with Sergei Severinov. to appear in the Journal of Economic Theory.
 Journal of Economic Theory July 2003, Volume 111, Issue 1, Pages 88-109. 
 * A [correction](papers/takeit_errata/errata.pdf) for one of the conditions used to prove the 
 main theorem.
-* [Competing Pre-Marital Investments](./papers/existence103.pdf) with
+* [Competing Pre-Marital Investments](/files/papers/existence103.pdf) with
 Aloysius Siow, revised March 2001. This is the extended working paper version of the paper that appeared in the Journal of Political Economy
 * Common Agency and The Revelation Principle in [postscript](/files/papers/common_agency5.ps)
 or [acrobat](/files/papers/common_agency5.pdf). Published in Econometrica 69 (5) pp 1349--1372 September 2001. Also [a correction](/files/papers/corrected_example.pdf) for an example that appeared in the paper.
