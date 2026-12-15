@@ -23,7 +23,7 @@ linked below.  You can read a
 * [A Folk Theorem for Competing Mechanisms](/papers/multiple_agency/multiple_agency.pdf) - with Christian Troncoso Valverde, Journal of Economic Theory  148(3) pp 953-973, 2013
 * [Definable and Contractible Contracts](/papers/folk_theorems/folk_theorem.pdf) - with Balazs Szentes, Econometrica 80(1) pp 363--411, 2012
 * [Foundations of Hedonic Equilibrium :A Bayesian Approach](/papers/foundations_hedonic_2/foundations_hedonic_2.pdf) 
-* [Other Regarding Preference: Outcomes, Intentions or Interdependence](/papers/ultimatum_game/ultimatum-game.pdf), with Yoram Halevy<br> , previously titled The Ultimatum Game; Interdependent Preferences in an Experimental Setting
+* [Other Regarding Preference: Outcomes, Intentions or Interdependence](/papers/ultimatum_game/working_paper/ultimatum-game.pdf), with Yoram Halevy<br> , previously titled The Ultimatum Game; Interdependent Preferences in an Experimental Setting
 * [Truncated Hedonic Equilibrium](/papers/truncated_hedonic/truncated_hedonic.pdf) 
 * [Unobservable Heterogeneity in Directed Search](https://montoya.econ.ubc.ca/papers/mixed_equilibrium/mixed_equilibrium.pdf) 
 * [Non-Cooperative Foundations of Hedonic Equilibrium](http://montoya.econ.ubc.ca/papers/foundations_hedonic/foundations_hedonic_2.pdf) July 2004
