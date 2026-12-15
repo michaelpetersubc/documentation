@@ -24,11 +24,11 @@ linked below.  You can read a
 * [Definable and Contractible Contracts](/papers/folk_theorems/folk_theorem.pdf) - with Balazs Szentes, Econometrica 80(1) pp 363--411, 2012
 * [Foundations of Hedonic Equilibrium :A Bayesian Approach](/papers/foundations_hedonic_2/foundations_hedonic_2.pdf) 
 * [Other Regarding Preference: Outcomes, Intentions or Interdependence](/papers/ultimatum_game/ultimatum-game.pdf), with Yoram Halevy<br> , previously titled The Ultimatum Game; Interdependent Preferences in an Experimental Setting
-* [Truncated Hedonic Equilibrium](/papers/truncated_heconic/truncated_hedonic.pdf) 
+* [Truncated Hedonic Equilibrium](/papers/truncated_hedonic/truncated_hedonic.pdf) 
 * [Unobservable Heterogeneity in Directed Search](https://montoya.econ.ubc.ca/papers/mixed_equilibrium/mixed_equilibrium.pdf) 
 * [Non-Cooperative Foundations of Hedonic Equilibrium](http://montoya.econ.ubc.ca/papers/foundations_hedonic/foundations_hedonic_2.pdf) July 2004
-* [The Pre-Marital Investment Game](http://montoya.econ.ubc.ca/papers/submitted_to_jet/revision/matching_limit_sim.pdf) February 2004, Revised December 2005
-* [Pre-Marital Investment Game: Addendum](http://montoya.econ.ubc.ca/papers/submitted_to_jet/revision/matching_limit_sim_add.pdf) an existence proof for the general version of the game.
+* [The Pre-Marital Investment Game](http://montoya.econ.ubc.ca/papers/matching_limit_sim/submitted_to_jet/revision/matching_limit_sim.pdf) February 2004, Revised December 2005
+* [Pre-Marital Investment Game: Addendum](http://montoya.econ.ubc.ca/papers/matching_limit_sim/submitted_to_jet/revision/matching_limit_sim_add.pdf) an existence proof for the general version of the game.
 * [An Ascending Double Auction](https://montoya.econ.ubc.ca/papers/information_revelation/final_revision/information_revelation_exp9.pdf) with Sergei Severinov.
 * [Pure Strategies and No Externalities with Multiple Agents](/files/papers/competing_mech2.pdf) to appear in Economic Theory.
 * [Internet Auctions with Many Traders](http://montoya.econ.ubc.ca/files/papers/internetauctionsjet.pdf) 
